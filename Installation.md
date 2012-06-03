@@ -17,12 +17,3 @@ This script exports aquarius-files and creates an installer pack
 The two generated files can be uploaded to the webroot of a site and run from the browser to extract the files.
 
 
-## Server config
-Genotec:
-%width=200%[[Attach:hcc.png | Attach:hcc.png]]%%
-Change web permissions to :\\
-directory-> public_html\\
-Access Permissions -> Write acces for web server
-
-
-
