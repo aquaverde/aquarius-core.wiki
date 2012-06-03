@@ -2,8 +2,8 @@
 
 ## 1. Generate installer files
 `svn checkout svn://server.name/aquarius-svn/trunk aquarius-local` 
-This script exports aquarius-files and creates an installer pack
- cd Sites/aquarius-local
+`This script exports aquarius-files and creates an installer pack`
+`cd Sites/aquarius-local`
  svn up
  php aquarius/bin/packer all                # complete site (backend & frontend)
  --
