@@ -1,7 +1,6 @@
 ==1. Generate installer files==
 This script exports aquarius-files and creates an installer pack
- cd Sites/aquarius-local
- svn up
+
  php aquarius/bin/packer all                # complete site (backend & frontend)
  --
  php aquarius/bin/packer full               # backend files only
