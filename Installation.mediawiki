@@ -12,5 +12,5 @@ This script exports aquarius-files and creates an installer pack
 ==2. Install aquarius==
 The two generated files can be uploaded to the webroot of a site and run from the browser to extract the files.
 
-Server config
+=Server config=
 Set webroot write acces for web server
