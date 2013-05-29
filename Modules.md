@@ -1,7 +1,7 @@
 ## Existing Modules
-* [Archiver](/aquaverde/aquarius-core/wiki/ModulesArchiver)  
-* [Dynform](/aquaverde/aquarius-core/wiki/ModulesDynform)  
-* [Newsletter](/aquaverde/aquarius-core/wiki/ModulesNewsletter)
+* [Archiver](/aquaverde/aquarius-core/wiki/Archiver)  
+* [Dynform](/aquaverde/aquarius-core/wiki/Dynform)  
+* [Newsletter](/aquaverde/aquarius-core/wiki/Newsletter)
 
 ## Install and configuration
 
