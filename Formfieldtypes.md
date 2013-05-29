@@ -10,7 +10,7 @@
 
 This is a standard one-line entry field. 
 
-[![][3]][3]
+![](http://wiki.aquarius3.ch/uploads/Aquarius3/ef.png)
 
 
 
