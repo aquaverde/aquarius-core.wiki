@@ -13,7 +13,7 @@ Templating with Smarty
 [Get nodes by filter](#9)  
 [Video](#10)  
 [Youtube](#11)  
-[Pointings](#12)  
+[Pointings](Pointings)  
 [Pushed](/aquaverde/aquarius-core/wiki/Templating-Code-snippets#pushed)  
 [Footer](#14)  
 [Searchform](#15)  
