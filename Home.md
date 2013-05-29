@@ -8,10 +8,10 @@ Welcome to the aquarius wiki!
 ### Websites Developement
 * **[Templating](/aquaverde/aquarius-core/wiki/Templating)**
 
-  * [Navigation](Navigation)   
-  * [Pictures](Pictures)  
-  * [Links](Links)  
-  * [Pointings](Pointings)  
+  * [Navigation](/aquaverde/aquarius-core/wiki/Navigation)   
+  * [Pictures](/aquaverde/aquarius-core/wiki/Pictures)  
+  * [Links](/aquaverde/aquarius-core/wiki/Links)  
+  * [Pointings](/aquaverde/aquarius-core/wiki/Pointings)  
 
 * **[Formfield types](/aquaverde/aquarius-core/wiki/FormfieldTypes)**  
 * **[Modules](/aquaverde/aquarius-core/wiki/Modules)**
