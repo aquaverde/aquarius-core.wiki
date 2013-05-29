@@ -4,7 +4,7 @@
 
 # Code snippets
 
-[Navigation](navigation)
+[Templating/Navigation](navigation)
 [Set home ID][2]  
 [Pictures][3]  
 [Files loop][4]  
