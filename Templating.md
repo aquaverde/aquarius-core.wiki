@@ -1,8 +1,6 @@
 Templating with Smarty
 
 ## Code snippets
-
-### Links
 [Navigation](Navigation)   
 [Pictures](Pictures)  
 [Links](Links)  
