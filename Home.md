@@ -5,6 +5,9 @@ Welcome to the aquarius wiki!
 * **[Installation](/aquaverde/aquarius-core/wiki/Installation)**
 
 
+***
+
+
 ### Websites Developement
 * **[Templating](/aquaverde/aquarius-core/wiki/Templating)**
   * [Navigation](/aquaverde/aquarius-core/wiki/Navigation)   
@@ -14,6 +17,10 @@ Welcome to the aquarius wiki!
 
 * **[Formfield types](/aquaverde/aquarius-core/wiki/FormfieldTypes)**  
 * **[Modules](/aquaverde/aquarius-core/wiki/Modules)**
+
+
+***
+
 
 ### CMS Developement
 * **[Technical Doc](/aquaverde/aquarius-core/wiki/Technical-Doc)**  
