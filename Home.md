@@ -6,8 +6,7 @@ Welcome to the aquarius wiki!
 
 
 ### Websites Developement
-* **[Templating](/aquaverde/aquarius-core/wiki/Templating)**
-
+* **[Templating](/aquaverde/aquarius-core/wiki/Templating)**  
   * [Navigation](/aquaverde/aquarius-core/wiki/Navigation)   
   * [Pictures](/aquaverde/aquarius-core/wiki/Pictures)  
   * [Links](/aquaverde/aquarius-core/wiki/Links)  
