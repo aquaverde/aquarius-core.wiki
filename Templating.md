@@ -6,7 +6,7 @@ Templating with Smarty
 [Set home ID](#2)  
 [Pictures](Pictures)  
 [Files loop](#filesloop)  
-[Links](templating_links)  
+[Links](Links)  
 [Get parent](#6)  
 [Get level](#7)  
 [Filter](#8)  
