@@ -1,0 +1,1 @@
+This module allows to display, edit and export a arbitrary database table by using the aquarius3-backend. Is better like this than with phpMyAdmin (the customers like it this way :-) ) 
