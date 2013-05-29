@@ -3,6 +3,7 @@
 * [Dynform](/aquaverde/aquarius-core/wiki/Dynform)  
 * [Newsletter](/aquaverde/aquarius-core/wiki/Newsletter)
 * [Tableexport](/aquaverde/aquarius-core/wiki/Tableexport)
+* [GoogleMaps](/aquaverde/aquarius-core/wiki/GoogleMaps)
 
 ## Install and configuration
 
