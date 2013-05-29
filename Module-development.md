@@ -1,7 +1,7 @@
 #### How to write a module
 
 [Module setup](/aquaverde/aquarius-core/wiki/Module-development#module-setup)  
-[Actions](/aquaverde/aquarius-core/wiki/Module-development#)  
+[Actions](/aquaverde/aquarius-core/wiki/Module-development#actions)  
 [Frontend Interfaces](/aquaverde/aquarius-core/wiki/Module-development#)  
 
 ## Module setup
