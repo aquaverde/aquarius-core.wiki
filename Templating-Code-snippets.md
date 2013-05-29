@@ -1,6 +1,6 @@
 # FE
 
-### Templating with Smarty
+Templating with Smarty
 
 ## Code snippets
 
