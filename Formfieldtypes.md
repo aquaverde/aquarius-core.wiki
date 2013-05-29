@@ -219,7 +219,7 @@ No more implemented
 
 Defines pointings to other nodes. In 'multi' mode pointings to more than one nodes are possible. 
 
-[![][11]][11]
+![](http://wiki.aquarius3.ch/uploads/Aquarius3/pointing.png)
 
 
 
@@ -237,7 +237,7 @@ Defines pointings to other nodes. In 'multi' mode pointings to more than one nod
 
 Defines pointings to other nodes with legend. Works only in 'multi' mode. 
 
-[![][12]][12]
+![](http://wiki.aquarius3.ch/uploads/Aquarius3/pointing_legend.png)
 
 
 
