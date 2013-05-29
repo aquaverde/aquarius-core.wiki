@@ -20,7 +20,7 @@
 [Footer][14]  
 [Searchform][15]  
 [Hide empty lists][16]  
-[Load google analytics with ajax][Load google analytics with ajax]  
+[Load google analytics with ajax][ajax]  
 
 
  
@@ -185,7 +185,8 @@ List pushed childs of some node.
 
  
 
-### Load google analytics with ajax 
+### Load google analytics with ajax
+## ajax
 
     {if $root->googleanalytics}
         {literal}
