@@ -4,6 +4,7 @@
 * [Newsletter](/aquaverde/aquarius-core/wiki/Newsletter)
 * [Tableexport](/aquaverde/aquarius-core/wiki/Tableexport)
 * [GoogleMaps](/aquaverde/aquarius-core/wiki/GoogleMaps)
+* [GlobalLegend](/aquaverde/aquarius-core/wiki/GlobalLegend)
 
 ## Install and configuration
 
