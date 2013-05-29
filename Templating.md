@@ -4,7 +4,7 @@ Templating with Smarty
 
 [Navigation](Navigation)   
 [Set home ID](#2)  
-[Pictures](templating_pictures)  
+[Pictures](Pictures)  
 [Files loop](#filesloop)  
 [Links](templating_links)  
 [Get parent](#6)  
