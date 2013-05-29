@@ -2,6 +2,7 @@
 * [Archiver](/aquaverde/aquarius-core/wiki/Archiver)  
 * [Dynform](/aquaverde/aquarius-core/wiki/Dynform)  
 * [Newsletter](/aquaverde/aquarius-core/wiki/Newsletter)
+* [Tableexport](/aquaverde/aquarius-core/wiki/Tableexport)
 
 ## Install and configuration
 
