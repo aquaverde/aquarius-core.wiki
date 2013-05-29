@@ -18,4 +18,9 @@ Welcome to the aquarius wiki!
 ### CMS Developement
 * **[Technical Doc](/aquaverde/aquarius-core/wiki/Technical-Doc)**  
 * **[Module Development](/aquaverde/aquarius-core/wiki/Module-Development)**  
+  * [Module setup](/aquaverde/aquarius-core/wiki/Module-development#module-setup)  
+  * [Actions](/aquaverde/aquarius-core/wiki/Module-development#actions)  
+  * [Frontend Interfaces](/aquaverde/aquarius-core/wiki/Module-development#frontend-interfaces)  
+
+
 * **[SQL Tricks](/aquaverde/aquarius-core/wiki/SQL-Trics)**  
