@@ -4,11 +4,11 @@
 
 # Code snippets
 
-[Templating/Navigation](navigation)
+[Navigation](templating/navigation)
 [Set home ID][2]  
-[Pictures][3]  
-[Files loop][4]  
-[Links][5]  
+[Pictures](templating/pictures)
+[Files loop]
+[Links](templating/links)  
 [Get parent][6]  
 [Get level][7]  
 [Filter][8]  
