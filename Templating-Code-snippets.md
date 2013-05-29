@@ -20,7 +20,7 @@
 [Footer][14]  
 [Searchform][15]  
 [Hide empty lists][16]  
-[Load google analytics with ajax][17]  
+[Load google analytics with ajax][Load google analytics with ajax]  
 
 
  
