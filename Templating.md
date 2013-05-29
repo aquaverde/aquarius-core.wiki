@@ -21,6 +21,8 @@ Templating with Smarty
 [Load google analytics with ajax](#load-google-analytics-with-ajax-)  
 
 
+***
+
  
 
 ### Set home ID
