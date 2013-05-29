@@ -105,3 +105,101 @@ Important here is to have a member variable with the name of the module.
     
 
 The rest is implemented like normal actions in aquarius.
+
+
+## Frontend Interfaces
+
+If you need to access a module from frontend templates, the easiest way is to register a frontend interface. This registers an object under the module's name, so that the object's methods can be called easily in the frontend. See [Registering Objects][1] in the Smarty manual. The 'smarty\_config\_frontend' hook must be registered for the module. 
+
+Here is how to register a frontend object: Override the frontend_interface() method of the module: 
+
+    class FishModule extends Module {
+            var $short = "fish";
+            var $name  = "Fish Module";
+            var $fish = 0;
+    
+            var $register_hooks = array('smarty_config', 'smarty_config_frontend');
+    
+            function frontend_interface() {
+                require_once 'lib/fishmodule_frontend.php';
+                return new FishModule_Frontend($this);
+            }
+    
+            function have_fish($count) {
+                $this->fish = $count;
+            }
+         }
+    
+
+Then you create the frontend interface in fishmodule/lib/fishmodule_frontend.php, example: 
+
+    class FishModule_Frontend {
+            var $module;
+            function __construct($module) {
+                $this->module = $module;
+            }
+    
+            function sayhello($params) {
+                return "Hello from ".$this->module->name;
+            }
+    
+            function canhasfish($params, $smarty) {
+                if (isset($params['fish'])) {
+                    $this->module->have_fish($params['fish']);
+                }
+                if ($this->module->fish > 0) {
+                    return "CAN HAS ".$this->module->fish." FISH!!";
+                } else {
+                    return "NO FISH!!!11";
+                }
+            }
+        }
+    
+
+This interface can then be accessed from all frontend templates, like so: 
+
+
+
+    {fish->sayhello}
+        => Hello from FishModule
+    
+        {fish->canhasfish}
+        => NO FISH!!!11
+    
+        {fish->canhasfish fish=2}
+        => CAN HAS 2 FISH!!
+    
+
+Note that the name to access the interface is the same as the module's short name. If you're minimalist, you just register the module itself for the frontend: 
+
+
+
+    class FishModule extends Module {
+            var $short = "fishmodule";
+            var $name  = "Fish Module";
+            var $fish = 0;
+    
+            var $register_hooks = array('smarty_config', 'smarty_config_frontend');
+    
+            function frontend_interface() {
+                return $this;
+            }
+    
+            function sayhello($params) {
+                return "Hello from ".$this->name;
+            }
+    
+            function canhasfish($params, $smarty) {
+                if (isset($params['fish'])) {
+                    $this->fish = $params['fish'];
+                }
+                if ($this->fish > 0) {
+                    return "CAN HAS ".$this->fish." FISH!!";
+                } else {
+                    return "NO FISH!!!11";
+                }
+            }
+        }
+    
+
+This example provides the same functionality as the first one, but it exposes all module methods to the template. This approach is not recommended.
