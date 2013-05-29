@@ -4,7 +4,7 @@
 
 # Code snippets
 
-[Navigation](templating/navigation)\\
+[Navigation](templating/navigation)   
 [Set home ID](#2)
 
 [Pictures](templating/pictures)
