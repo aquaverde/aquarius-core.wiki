@@ -4,7 +4,7 @@ Welcome to the aquarius wiki!
 
 ### Documentation
 * **Requirements:** see doc/requirements.txt
-* **Installation** Have a look at the [blank aquarius](https://github.com/aquaverde/aquarius-blank#installation) template repository. Installing from scratch is not documented.
+* **Installation:** Have a look at the [blank aquarius](https://github.com/aquaverde/aquarius-blank#installation) template repository. Installing from scratch is not documented.
 
 
 ***
