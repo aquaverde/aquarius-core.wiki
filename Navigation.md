@@ -1,7 +1,3 @@
-# Navigation
-
-## Navigation
-
 [1 level][1]  
 [2 levels][2]  
 [Nested, 2 levels (menu)][3]  
