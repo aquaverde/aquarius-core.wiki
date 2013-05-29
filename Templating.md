@@ -7,20 +7,20 @@ Templating with Smarty
 * [Pointings](Pointings)  
 
 ### On This Page
-[Set home ID](#2)  
-[Files loop](#filesloop)  
-[Get parent](#6)  
-[Get level](#7)  
-[Filter](#8)  
-[Get nodes by filter](#9)  
-[Video](#10)  
-[Youtube](#11)  
+[Set home ID](/aquaverde/aquarius-core/wiki/Templating#set-home-id)  
+[Files loop](/aquaverde/aquarius-core/wiki/Templating#files-loop-)  
+[Get parent](/aquaverde/aquarius-core/wiki/Templating#get-parent)  
+[Get level](/aquaverde/aquarius-core/wiki/Templating#get-level-of-current-node)  
+[Filter](/aquaverde/aquarius-core/wiki/Templating#filter)  
+[Get nodes by filter](/aquaverde/aquarius-core/wiki/Templating#get-nodes-by-filter)  
+[Video](/aquaverde/aquarius-core/wiki/Templating#video)  
+[Youtube](/aquaverde/aquarius-core/wiki/Templating#youtube)  
 [Pushed](/aquaverde/aquarius-core/wiki/Templating-Code-snippets#pushed)  
-[Footer](#14)  
-[Searchform](#15)  
-[Hide empty lists](#16)  
-[Load google analytics with ajax](#load-google-analytics-with-ajax-)  
-[Smarty Trics](#16) 
+[Footer](/aquaverde/aquarius-core/wiki/Templating#footer)  
+[Searchform](/aquaverde/aquarius-core/wiki/Templating#searchform)  
+[Hide empty lists](/aquaverde/aquarius-core/wiki/Templating#hide-empty-lists)  
+[Load google analytics with ajax](/aquaverde/aquarius-core/wiki/Templating#load-google-analytics-with-ajax-)  
+[Smarty Stuff](/aquaverde/aquarius-core/wiki/Templating#smarty-stuff) 
 
 ***
 
