@@ -3,7 +3,7 @@ Welcome to the aquarius wiki!
 ***
 
 ### Documentation
-* **[Requirements](/aquaverde/aquarius-core/wiki/Requirements)**
+* **Requirements: see doc/requirements.txt**
 * **[Installation](/aquaverde/aquarius-core/wiki/Installation)**
 
 
