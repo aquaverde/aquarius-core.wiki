@@ -16,7 +16,7 @@
 [Video](#10)  
 [Youtube](#11)  
 [Pointings](#12)  
-[Pushed](https://github.com/aquaverde/aquarius-core/wiki/Templating-Code-snippets#pushed)  
+[Pushed](/aquaverde/aquarius-core/wiki/Templating-Code-snippets#pushed)  
 [Footer](#14)  
 [Searchform](#15)  
 [Hide empty lists](#16)  
