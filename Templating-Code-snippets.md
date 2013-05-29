@@ -7,7 +7,7 @@
 [Navigation](templating/navigation)
 [Set home ID][2]  
 [Pictures](templating/pictures)
-[Files loop]
+[Files loop](#filesloop)
 [Links](templating/links)  
 [Get parent][6]  
 [Get level][7]  
@@ -32,7 +32,7 @@
 
  
 
-### Files Loop
+### Files Loop <a id="filesloop"></a>
 
     {if $files|@count}
             <div class="content-download">
