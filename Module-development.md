@@ -1,5 +1,9 @@
 #### How to write a module
 
+[Module setup]()
+[Actions]()
+[Frontend Interfaces]()
+
 ## Module setup
 
 All modules have to be located in the `modules` subdirectory of the project path. Each module maintains the following directory structure: 
