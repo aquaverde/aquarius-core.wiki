@@ -1,6 +1,6 @@
-!!Templating with Smarty
+= Templating with Smarty
 
-!Code snippets
+== Code snippets
 
 [[navigation | Navigation]]\\
 [[#homeID | Set home ID]]\\
