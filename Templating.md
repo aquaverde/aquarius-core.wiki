@@ -1,10 +1,10 @@
 Templating with Smarty
 
 ## Code snippets
-[Navigation](Navigation)   
-[Pictures](Pictures)  
-[Links](Links)  
-[Pointings](Pointings)  
+* [Navigation](Navigation)   
+* [Pictures](Pictures)  
+* [Links](Links)  
+* [Pointings](Pointings)  
 
 ### On This Page
 [Set home ID](#2)  
