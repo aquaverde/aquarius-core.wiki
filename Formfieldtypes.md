@@ -2,7 +2,7 @@
 
 # Standard formfield types
 
-
+![FormFields](http://wiki.aquarius3.ch/uploads/Aquarius3/form.png)
 
 
 
