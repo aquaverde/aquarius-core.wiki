@@ -16,8 +16,3 @@ Form arguments for archiver:
 *   sup1: 1 -> deactivate node when archiving 
 *   sup3: target node (name or id) 
 *   sup4: "first" -> archive to the 1st subnode 
-
-<< | [modules][1] | [Dynform][2] >>
-
- [1]: http://wiki.aquarius3.ch/pmwiki.php/Aquarius3/Existingmodules
- [2]: http://wiki.aquarius3.ch/pmwiki.php/Aquarius3/Dynform
