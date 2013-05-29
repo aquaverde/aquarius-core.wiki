@@ -212,10 +212,10 @@ use $smarty.const.THE\_CONST\_VAR
 
 ### Write { or }
 
-{ldelim} {rdelim} 
+    {ldelim} {rdelim} 
 
 
 
 ### List formfields from a form
 
-{$content->get\_fields()|@array\_keys|@print_r}
+    {$content->get\_fields()|@array\_keys|@print_r}
