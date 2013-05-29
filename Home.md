@@ -3,8 +3,8 @@ Welcome to the aquarius wiki!
 
 ## Websites Developement
 * [Templating](/aquaverde/aquarius-core/wiki/Templating)
-* * [Navigation](templating_navigation)   
-* * [Set home ID](#2)  
+* *  [Navigation](templating_navigation)   
+* *  [Set home ID](#2)  
 * * [Pictures](templating_pictures)  
 * * [Files loop](#filesloop)  
 * * [Links](templating_links)  
