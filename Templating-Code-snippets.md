@@ -185,8 +185,7 @@ List pushed childs of some node.
 
  
 
-### Load google analytics with ajax
-## ajax
+### Load google analytics with ajax <a id="ajax"></a>
 
     {if $root->googleanalytics}
         {literal}
