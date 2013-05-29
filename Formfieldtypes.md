@@ -27,7 +27,7 @@ This is a standard one-line entry field.
 
 An entryfield with more than one line. 
 
-[![][4]][4]
+![](http://wiki.aquarius3.ch/uploads/Aquarius3/mle.png)
 
 
 
@@ -61,7 +61,7 @@ An entryfield with more than one line, with Monospaced font.
 
 Allow the users to enter formattet text. 
 
-[![][5]][5]
+![](http://wiki.aquarius3.ch/uploads/Aquarius3/rte.png)
 
 
 
@@ -79,7 +79,7 @@ Allow the users to enter formattet text.
 
 Attach files to a content. In 'multi' mode more than one file may be attached (e.g. to create a primitive gallery). 
 
-[![][6]][6]
+![](http://wiki.aquarius3.ch/uploads/Aquarius3/files.png)
 
 
 
@@ -98,7 +98,7 @@ Attach files to a content. In 'multi' mode more than one file may be attached (e
 
 Attach link to a content. In 'multi' mode more than one link may be attached (e.g. to create link list). 
 
-[![][7]][7]
+![](http://wiki.aquarius3.ch/uploads/Aquarius3/link.png)
 
 
 
@@ -118,7 +118,7 @@ Attach link to a content. In 'multi' mode more than one link may be attached (e.
 
 Well a date. 
 
-[![][8]][8]
+![](http://wiki.aquarius3.ch/uploads/Aquarius3/date.png)
 
 
 
@@ -145,7 +145,7 @@ A number, usually an integer. To store values with decimal places, supply desire
 
 Create a dropdown list with certain values. 
 
-[![][9]][9]
+![](http://wiki.aquarius3.ch/uploads/Aquarius3/select.png)
 
     **name** sf  
     **sup3** comma separated list of key=value pairs (e.g. 1=one,2=two)
@@ -191,7 +191,8 @@ A radiogroup (user can only select one out of two options).
 
 A single boolean checkbox (on/off) 
 
-[![][10]][10]
+
+![](http://wiki.aquarius3.ch/uploads/Aquarius3/checkbox.png)
 
 
 
