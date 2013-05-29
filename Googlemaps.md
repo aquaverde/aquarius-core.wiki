@@ -1,7 +1,4 @@
 # GoogleMaps
-
-[config][2] | [javascript][3] | [Backend use][4] | [Frontend use][5] | [css use][6] | [bugs][7] 
-
  
 
 ## Config
