@@ -13,7 +13,7 @@ Welcome to the aquarius wiki!
   * [Links](Links)  
   * [Pointings](Pointings)  
 
-* **[Formfield types](FormfieldTypes)**  
-* **[Modules](Modules)**
+* **[Formfield types](/aquaverde/aquarius-core/wiki/FormfieldTypes)**  
+* **[Modules](/aquaverde/aquarius-core/wiki/Modules)**
 
 ### CMS Developement
