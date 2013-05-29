@@ -24,9 +24,9 @@
 
 [[#homeID]]
 !!!Set home ID
-[@
+
     <body{if $node->name==home} id="home"{/if}>
-@]
+
 
 
 [[#filesloop]]
