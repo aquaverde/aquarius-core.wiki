@@ -87,3 +87,21 @@ The following code shows an example of the `menu_init` hook:
     
 
 The smarty\_config* callbacks are implemented in the Module class, where the lang directories and template directories are added to the smarty container. If your module does not need smarty (no templates, no plugins) you do not need the smarty\_config* hooks.
+
+
+## Actions
+
+
+
+### lib/action/mymodule.php
+
+If you need aquarius-like actions in your module this file is the right place to implement them. This action needs to subclass the ModuleAction class (`lib/moduleaction.php`). The ModuleAction class encapsulates the access to this module as the backend users can be restricted access to certain modules. 
+
+Important here is to have a member variable with the name of the module. 
+
+
+
+    var $modname = "archiver";
+    
+
+The rest is implemented like normal actions in aquarius.
