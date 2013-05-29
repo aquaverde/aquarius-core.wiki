@@ -2,7 +2,7 @@ Templating with Smarty
 
 ## Code snippets
 
-[Navigation](Templating-navigation)   
+[Navigation](Navigation)   
 [Set home ID](#2)  
 [Pictures](templating_pictures)  
 [Files loop](#filesloop)  
