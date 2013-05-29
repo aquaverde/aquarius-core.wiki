@@ -31,5 +31,6 @@ Welcome to the aquarius wiki!
   * [Actions](/aquaverde/aquarius-core/wiki/Module-development#actions)  
   * [Frontend Interfaces](/aquaverde/aquarius-core/wiki/Module-development#frontend-interfaces)  
 
+* **[SQL Tricks](/aquaverde/aquarius-core/wiki/SQL-Trics)** 
 
-* **[SQL Tricks](/aquaverde/aquarius-core/wiki/SQL-Trics)**  
+***
