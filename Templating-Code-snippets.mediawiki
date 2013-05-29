@@ -1,186 +1,202 @@
-= Templating with Smarty
+# FE
 
-== Code snippets
+## Templating with Smarty
 
-[[navigation | Navigation]]\\
-[[#homeID | Set home ID]]\\
-[[pictures | Pictures]]\\
-[[#filesloop | Files loop]]\\
-[[links | Links]]\\
-[[#getparents | Get parent]]\\
-[[#getlevel | Get level]]\\
-[[#filter | Filter]]\\
-[[#select | Get nodes by filter]]\\
-[[#video | Video]]\\
-[[#youtube | Youtube]]\\
-[[pointings | Pointings]]\\
-[[#pushed | Pushed]]\\
-[[#footer | Footer]]\\
-[[#searchform | Searchform]]\\
-[[#hideemptylists | Hide empty lists]]\\
-[[#googleanalytics | Load google analytics with ajax]]\\
+# Code snippets
+
+[Navigation][1]  
+[Set home ID][2]  
+[Pictures][3]  
+[Files loop][4]  
+[Links][5]  
+[Get parent][6]  
+[Get level][7]  
+[Filter][8]  
+[Get nodes by filter][9]  
+[Video][10]  
+[Youtube][11]  
+[Pointings][12]  
+[Pushed][13]  
+[Footer][14]  
+[Searchform][15]  
+[Hide empty lists][16]  
+[Load google analytics with ajax][17]  
 
 
+ 
 
-[[#homeID]]
-!!!Set home ID
+### Set home ID
 
     <body{if $node->name==home} id="home"{/if}>
+    
 
-
-
-[[#filesloop]]
-!!!Files Loop
-[@
-    {if $files|@count}
-        <div class="content-download">
-            <h3>{wording download}</h3>
-            <ul class="download">
-                {foreach from=$files item=file}
-                    <li><a href="{$file.file}" title="{$file.file|filetype}, {$file.file|size}" target="_blank">
-                            {if $file.legend}{$file.legend}{else}{$file.file|basename}{/if}
-                        </a>
-                        | {$file.file|filetype}, {$file.file|size}
-                    </li>
-                {/foreach}                
-            </ul>
-        </div>
-    {/if}  
-@]
-
-  
-[[#getparents]]
-!!!Get parent
-[@
-    {assign var=parent value=$node->get_parent()}
-    <h1>{$parent->title}</h1>
-@]
-  
-[[#getlevel]]
-!!!Get level of current node
-[@
-	{* get the node on level 1 *}
-	{assign var="parents" value=$node->get_parents(true)}
-	{assign var="secondlevel" value=$parents.1}
-	{if $secondlevel}<h2>{$secondlevel->get_title()}</h2>{/if}
-@]
  
-[[#filter]]
-!!!Filter
-[@
+
+### Files Loop
+
+    {if $files|@count}
+            <div class="content-download">
+                <h3>{wording download}</h3>
+                <ul class="download">
+                    {foreach from=$files item=file}
+                        <li><a href="{$file.file}" title="{$file.file|filetype}, {$file.file|size}" target="_blank">
+                                {if $file.legend}{$file.legend}{else}{$file.file|basename}{/if}
+                            </a>
+                            | {$file.file|filetype}, {$file.file|size}
+                        </li>
+                    {/foreach}                
+                </ul>
+            </div>
+        {/if}  
+    
+
+ 
+
+### Get parent
+
+    {assign var=parent value=$node->get_parent()}
+        <h1>{$parent->title}</h1>
+    
+
+ 
+
+### Get level of current node
+
+    {* get the node on level 1 *}
+    	{assign var="parents" value=$node->get_parents(true)}
+    	{assign var="secondlevel" value=$parents.1}
+    	{if $secondlevel}<h2>{$secondlevel->get_title()}</h2>{/if}
+    
+
+ 
+
+### Filter
+
     {list childrenof=root filter="has menu_position main"}
-        <li>{link node=$item.node class=,on}{$title|escape}{/link}
-    {/list}
-@]
+            <li>{link node=$item.node class=,on}{$title|escape}{/link}
+        {/list}
+    
 
-[[#select]]
-!!!Get nodes by filter
+ 
+
+### Get nodes by filter
+
     {select filter="has menu_position top"}
-        <li>{link node=$item.node class=",on"}{$item.content->title}{/link}</li>
-    {/select}
+            <li>{link node=$item.node class=",on"}{$item.content->title}{/link}</li>
+        {/select}
+    
 
-[[#video]]
-!!!Video
+ 
+
+### Video
+
     <video autobuffer="autobuffer" controls="controls" width="{$video_width|default:854}" height="{$video_height|default:480}">
-        {if $mp4}<source src="{$mp4.file}" type="video/mp4;">{/if}
-        {if $ogg}<source src="{$ogg.file}" type="video/ogg;">{/if}
-        {if $flv}
-        <embed 
-            src="/lib/flash/player.swf" 
-            width="{$video_width|default:854}" 
-            height="{$video_height|default:480}"
-            allowscriptaccess="always"
-            allowfullscreen="true"
-            flashvars="file={$flv.file}&usefullscreen=true&autostart=true&controlbar.position=over" 
-            wmode="transparent"
-        />
-        {/if}
-    </video>
+            {if $mp4}<source src="{$mp4.file}" type="video/mp4;">{/if}
+            {if $ogg}<source src="{$ogg.file}" type="video/ogg;">{/if}
+            {if $flv}
+            <embed 
+                src="/lib/flash/player.swf" 
+                width="{$video_width|default:854}" 
+                height="{$video_height|default:480}"
+                allowscriptaccess="always"
+                allowfullscreen="true"
+                flashvars="file={$flv.file}&usefullscreen=true&autostart=true&controlbar.position=over" 
+                wmode="transparent"
+            />
+            {/if}
+        </video>
+    
 
-[[#youtube]]
-!!!Youtube
-[@
+ 
+
+### Youtube
+
     {if $video_youtube}
-        <a href="http://www.youtube.com/embed/{$video_youtube}" class="video cbox" title="" data-width="853" data-height="480">
-            <div><span></span></div>
-            <img src="http://img.youtube.com/vi/{$video_youtube}/0.jpg" alt="teaser" width="225">
-        </a>
-    {/if}
-@]
+            <a href="http://www.youtube.com/embed/{$video_youtube}" class="video cbox" title="" data-width="853" data-height="480">
+                <div><span></span></div>
+                <img src="http://img.youtube.com/vi/{$video_youtube}/0.jpg" alt="teaser" width="225">
+            </a>
+        {/if}
+    
 
-[[#pushed]]
-!!!Pushed
-List pushed childs of some node.
+ 
+
+### Pushed
+
+List pushed childs of some node. 
+
     {pushed childsof=videos shuffle=true limit=1}
-        {$entry->code}
-    {/pushed
+            {$entry->code}
+        {/pushed
+    
 
+ 
 
-[[#footer]]
-!!!Footer
-[@
+### Footer
+
     {load node=root var=root}
-    <div id="footer">
-        <div class="left">
-            <h3>{$root->footer_title}</h3>
-            {$root->footer_address}
-        </div>
-        <div class="right">
-            <ul class="footerNav">
-                {list nodes=references,impressum}
-                    <li>{link node=$item.node class=",on"}{$title}{/link}</li>
-                {/list}
-            </ul>
-            <div id="social">
-                {foreach from=$root->footer_social item=social}
-                    <a href="{$social.legend}{href node=$node}" target="_blank"><img src="{$social.file}" alt="" /></a>
-                {/foreach}
+        <div id="footer">
+            <div class="left">
+                <h3>{$root->footer_title}</h3>
+                {$root->footer_address}
+            </div>
+            <div class="right">
+                <ul class="footerNav">
+                    {list nodes=references,impressum}
+                        <li>{link node=$item.node class=",on"}{$title}{/link}</li>
+                    {/list}
+                </ul>
+                <div id="social">
+                    {foreach from=$root->footer_social item=social}
+                        <a href="{$social.legend}{href node=$node}" target="_blank"><img src="{$social.file}" alt="" /></a>
+                    {/foreach}
+                </div>
             </div>
         </div>
-    </div>
-@]
+    
 
+ 
 
-[[#searchform]]
-!!!Searchform
-[@
+### Searchform
+
     <form action="{href node=search}" method="get" name="searchform">
-        <input type="text" name="search" placeholder="{wording keyword search}" class="search" /><input type="submit" value="" class="button" />
-    </form>
-@]
+            <input type="text" name="search" placeholder="{wording keyword search}" class="search" /><input type="submit" value="" class="button" />
+        </form>
+    
 
-[[#hideemptylists]]
-!!!Hide empty lists
-[@
+ 
+
+### Hide empty lists
+
     {loadnodes childrenof=241 limit=4 var=news}
-    {if $news}
-	<div id="footer">
-            <strong>{wording footer_news}</strong>&nbsp; 
-	    {foreach from=$news item=item}
-		{if $item.content->pointer}
-	            | {link node=$item.content->pointer}{$item.content->title}{/link} 
-    	        {else}
-	  	    |{$item.content->title}
-		{/if}
-	    {/foreach}
-	</div>
-    {/if}
-@]
+        {if $news}
+    	<div id="footer">
+                <strong>{wording footer_news}</strong>&nbsp; 
+    	    {foreach from=$news item=item}
+    		{if $item.content->pointer}
+    	            | {link node=$item.content->pointer}{$item.content->title}{/link} 
+        	        {else}
+    	  	    |{$item.content->title}
+    		{/if}
+    	    {/foreach}
+    	</div>
+        {/if}
+    
 
-[[#googleanalytics]]
-!!!Load google analytics with ajax
-[@
-{if $root->googleanalytics}
-    {literal}
-        <script>
-            $(window).load(function() {
-                var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
-                $.ajax({
-                    url: gaJsHost+'google-analytics.com/ga.js', type: 'get', dataType: 'script', cache: true,
-                    success: function() { try { _gat._getTracker("{/literal}{$root->googleanalytics}{literal}")._trackPageview(); } catch(err) {} }
+ 
+
+### Load google analytics with ajax
+
+    {if $root->googleanalytics}
+        {literal}
+            <script>
+                $(window).load(function() {
+                    var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+                    $.ajax({
+                        url: gaJsHost+'google-analytics.com/ga.js', type: 'get', dataType: 'script', cache: true,
+                        success: function() { try { _gat._getTracker("{/literal}{$root->googleanalytics}{literal}")._trackPageview(); } catch(err) {} }
+                    });
                 });
-            });
-        </script>
-    {/literal}
-{/if}
-@]
+            </script>
+        {/literal}
+    {/if}
