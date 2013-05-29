@@ -16,7 +16,7 @@
 [Video](#10)  
 [Youtube](#11)  
 [Pointings](#12)  
-[Pushed](#13)  
+[Pushed](#pushed)  
 [Footer](#14)  
 [Searchform](#15)  
 [Hide empty lists](#16)  
