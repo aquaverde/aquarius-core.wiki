@@ -1,5 +1,3 @@
-# FE
-
 Templating with Smarty
 
 ### Code snippets
