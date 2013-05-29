@@ -9,18 +9,18 @@
 [Pictures](templating/pictures)  
 [Files loop](#filesloop)  
 [Links](templating/links)  
-[Get parent][6]  
-[Get level][7]  
-[Filter][8]  
-[Get nodes by filter][9]  
-[Video][10]  
-[Youtube][11]  
-[Pointings][12]  
-[Pushed][13]  
-[Footer][14]  
-[Searchform][15]  
-[Hide empty lists][16]  
-[Load google analytics with ajax](#ajax)  
+[Get parent](#6)  
+[Get level](#7)  
+[Filter](#8)  
+[Get nodes by filter](#9)  
+[Video](#10)  
+[Youtube](#11)  
+[Pointings](#12)  
+[Pushed](#13)  
+[Footer](#14)  
+[Searchform](#15)  
+[Hide empty lists](#16)  
+[Load google analytics with ajax](##ajax)  
 
 
  
