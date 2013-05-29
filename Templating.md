@@ -19,7 +19,8 @@ Templating with Smarty
 [Footer](#14)  
 [Searchform](#15)  
 [Hide empty lists](#16)  
-[Load google analytics with ajax](#load-google-analytics-with-ajax-)  
+[Load google analytics with ajax](#load-google-analytics-with-ajax-)
+[Smarty Trics](#16) 
 
 ***
 
@@ -200,3 +201,21 @@ List pushed childs of some node.
             </script>
         {/literal}
     {/if}
+
+# Smarty stuff
+
+### Using php defines in smarty templates
+
+use $smarty.const.THE\_CONST\_VAR 
+
+
+
+### Write { or }
+
+{ldelim} {rdelim} 
+
+
+
+### List formfields from a form
+
+{$content->get\_fields()|@array\_keys|@print_r}
