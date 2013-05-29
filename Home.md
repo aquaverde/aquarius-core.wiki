@@ -6,7 +6,7 @@ Welcome to the aquarius wiki!
 
 
 ### Websites Developement
-* **[Templating](/aquaverde/aquarius-core/wiki/Templating)**  
+* **[Templating](/aquaverde/aquarius-core/wiki/Templating)**
   * [Navigation](/aquaverde/aquarius-core/wiki/Navigation)   
   * [Pictures](/aquaverde/aquarius-core/wiki/Pictures)  
   * [Links](/aquaverde/aquarius-core/wiki/Links)  
@@ -17,7 +17,7 @@ Welcome to the aquarius wiki!
 
 ### CMS Developement
 * **[Technical Doc](/aquaverde/aquarius-core/wiki/Technical-Doc)**  
-* **[Module Development](/aquaverde/aquarius-core/wiki/Module-Development)**  
+* **[Module Development](/aquaverde/aquarius-core/wiki/Module-Development)**
   * [Module setup](/aquaverde/aquarius-core/wiki/Module-development#module-setup)  
   * [Actions](/aquaverde/aquarius-core/wiki/Module-development#actions)  
   * [Frontend Interfaces](/aquaverde/aquarius-core/wiki/Module-development#frontend-interfaces)  
