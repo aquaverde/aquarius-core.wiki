@@ -2,24 +2,26 @@ Templating with Smarty
 
 ## Code snippets
 
+### Links
 [Navigation](Navigation)   
-[Set home ID](#2)  
 [Pictures](Pictures)  
-[Files loop](#filesloop)  
 [Links](Links)  
+[Pointings](Pointings)  
+
+### On This Page
+[Set home ID](#2)  
+[Files loop](#filesloop)  
 [Get parent](#6)  
 [Get level](#7)  
 [Filter](#8)  
 [Get nodes by filter](#9)  
 [Video](#10)  
 [Youtube](#11)  
-[Pointings](Pointings)  
 [Pushed](/aquaverde/aquarius-core/wiki/Templating-Code-snippets#pushed)  
 [Footer](#14)  
 [Searchform](#15)  
 [Hide empty lists](#16)  
 [Load google analytics with ajax](#load-google-analytics-with-ajax-)  
-
 
 ***
 
