@@ -1,6 +1,6 @@
 Templating with Smarty
 
-### Code snippets
+## Code snippets
 
 [Navigation](templating_navigation)   
 [Set home ID](#2)  
