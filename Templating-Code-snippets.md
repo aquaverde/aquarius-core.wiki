@@ -4,7 +4,7 @@
 
 # Code snippets
 
-[Navigation][1]  
+[Navigation](navigation)
 [Set home ID][2]  
 [Pictures][3]  
 [Files loop][4]  
@@ -185,7 +185,7 @@ List pushed childs of some node.
 
  
 
-### Load google analytics with ajax [17]
+### Load google analytics with ajax 
 
     {if $root->googleanalytics}
         {literal}
