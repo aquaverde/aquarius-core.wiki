@@ -10,12 +10,12 @@
 ### Get pointings to active node, example with pictures
 
     <ul id="slide-images">
-            {pointings to=$node shuffle=true children_of=50}
+        {pointings to=$node shuffle=true children_of=50}
             <li>
                 <img src="{$pointing->picture.file}" alt="{$pointing->picture.legend}" />
             </li>
-            {/pointings}
-        </ul>
+        {/pointings}
+    </ul>
 
 
 
