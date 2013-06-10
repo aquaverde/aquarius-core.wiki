@@ -84,10 +84,10 @@ Attach files to a content. In 'multi' mode more than one file may be attached (e
 
 
 **name** file
-     :sup1: 1 -> Enable subdirectory selection
-     :sup2: 1 -> Enable direct file selection via dropdown
-     :sup3: path relative from FILEBASEDIR, without leading or trailing slashes. example: pictures/content
-     :sup4: activate additional input field with given name -> field.description
+**sup1** 1 -> Enable subdirectory selection
+**sup2** 1 -> Enable direct file selection via dropdown
+**sup3** path relative from FILEBASEDIR, without leading or trailing slashes. example: pictures/content
+**sup4** activate additional input field with given name -> field.description
     
 
 * * *
