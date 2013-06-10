@@ -1,6 +1,3 @@
-[Pointing to active node][1]  
-
-
 ### Get pointings to active node
 
     {pointings to=$node limit=1 shuffle=true children_of=50}
