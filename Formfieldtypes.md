@@ -102,17 +102,12 @@ Attach link to a content. In 'multi' mode more than one link may be attached (e.
 
 
 
-**name** link
-     :sup2: for no target option set to 1
-     :sup3: Label for 'Link'
-     :sup4: Label for 'Linktext'
-    
-
-
+**name** link  
+**sup2** for no target option set to 1  
+**sup3** Label for 'Link'  
+**sup4** Label for 'Linktext'  
 
 * * *
-
-
 
 ## Date
 
@@ -121,25 +116,16 @@ Well a date.
 ![](http://wiki.aquarius3.ch/uploads/Aquarius3/date.png)
 
 
-
-**name** date
+**name** date  
     
 
-
-
 * * *
-
-
 
 ## Number (Formfield_Int)
 
 A number, usually an integer. To store values with decimal places, supply desired precision in sup1. Note that if sup1 is zero, the value is parsed as int, and consequently cannot cross the native limits for integers. If sup1 is set, the value is kept as string, using the PHP BC Math representation. To save arbitrarly large integers, set sup1=-1. 
 
-
-
 * * *
-
-
 
 ## Selectfield
 
@@ -150,12 +136,7 @@ Create a dropdown list with certain values.
 **name** sf  
 **sup3** comma separated list of key=value pairs (e.g. 1=one,2=two)
     
-
-
-
 * * *
-
-
 
 ## Radiogroup
 
@@ -166,11 +147,7 @@ A radiogroup (user can only select one option).
      example: 1=red,2=blue,3=green
     
 
-
-
 * * *
-
-
 
 ## Radiobool
 
@@ -181,47 +158,30 @@ A radiogroup (user can only select one out of two options).
 **sup4** the other
     
 
-
-
 * * *
-
-
 
 ## Checkbox
 
 A single boolean checkbox (on/off) 
 
-
 ![](http://wiki.aquarius3.ch/uploads/Aquarius3/checkbox.png)
 
-
-
-**name** checkbox
+**name** checkbox  
     
 
-
-
 * * *
-
-
 
 ## Multiple Input
 
 No more implemented 
 
-
-
 * * *
-
-
 
 ## Pointing
 
 Defines pointings to other nodes. In 'multi' mode pointings to more than one nodes are possible. 
 
 ![](http://wiki.aquarius3.ch/uploads/Aquarius3/pointing.png)
-
-
 
 **name** pointing  
 **sup2** root node of the pointing  
@@ -230,8 +190,6 @@ Defines pointings to other nodes. In 'multi' mode pointings to more than one nod
     
 
 * * *
-
-
 
 ## Pointing Legend
 
@@ -252,8 +210,6 @@ Defines pointings to other nodes with legend. Works only in 'multi' mode.
 
 * * *
 
-
-
 ## Xref
 
 **name** xref  
@@ -261,7 +217,6 @@ Defines pointings to other nodes with legend. Works only in 'multi' mode.
     
 
 * * *
-
 
 
 ## Xref Selection
@@ -272,7 +227,6 @@ Defines pointings to other nodes with legend. Works only in 'multi' mode.
     
 
 * * *
-
 
 
 # Module formfield types
