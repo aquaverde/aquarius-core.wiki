@@ -14,7 +14,7 @@ This is a standard one-line entry field.
 
 
 
-    **name** ef
+**name** ef
     
 
 
@@ -31,8 +31,8 @@ An entryfield with more than one line.
 
 
 
-    **name** mle  
-    **sup1** height of the entryfields (lines)
+**name** mle  
+**sup1** height of the entryfields (lines)
     
 
 
@@ -47,8 +47,8 @@ An entryfield with more than one line, with Monospaced font.
 
 
 
-    **name** code  
-    **sup1** height of the entryfields (lines)
+**name** code  
+**sup1** height of the entryfields (lines)
     
 
 
@@ -65,8 +65,8 @@ Allow the users to enter formattet text.
 
 
 
-    **name** rte  
-    **sup1** height of the entryfields (pixels), default 250
+**name** rte  
+**sup1** height of the entryfields (pixels), default 250
     
 
 
@@ -83,7 +83,7 @@ Attach files to a content. In 'multi' mode more than one file may be attached (e
 
 
 
-    **name** file
+**name** file
      :sup1: 1 -> Enable subdirectory selection
      :sup2: 1 -> Enable direct file selection via dropdown
      :sup3: path relative from FILEBASEDIR, without leading or trailing slashes. example: pictures/content
@@ -102,7 +102,7 @@ Attach link to a content. In 'multi' mode more than one link may be attached (e.
 
 
 
-    **name** link
+**name** link
      :sup2: for no target option set to 1
      :sup3: Label for 'Link'
      :sup4: Label for 'Linktext'
@@ -122,7 +122,7 @@ Well a date.
 
 
 
-    **name** date
+**name** date
     
 
 
@@ -147,8 +147,8 @@ Create a dropdown list with certain values.
 
 ![](http://wiki.aquarius3.ch/uploads/Aquarius3/select.png)
 
-    **name** sf  
-    **sup3** comma separated list of key=value pairs (e.g. 1=one,2=two)
+**name** sf  
+**sup3** comma separated list of key=value pairs (e.g. 1=one,2=two)
     
 
 
@@ -161,8 +161,8 @@ Create a dropdown list with certain values.
 
 A radiogroup (user can only select one option). 
 
-    **name** radiogroup  
-    **sup3** comma separated list of possible values
+**name** radiogroup  
+**sup3** comma separated list of possible values
      example: 1=red,2=blue,3=green
     
 
@@ -176,9 +176,9 @@ A radiogroup (user can only select one option).
 
 A radiogroup (user can only select one out of two options). 
 
-    **name** radiobool  
-    **sup3** one option  
-    **sup4** the other
+**name** radiobool  
+**sup3** one option  
+**sup4** the other
     
 
 
@@ -196,7 +196,7 @@ A single boolean checkbox (on/off)
 
 
 
-    **name** checkbox
+**name** checkbox
     
 
 
@@ -223,10 +223,10 @@ Defines pointings to other nodes. In 'multi' mode pointings to more than one nod
 
 
 
-    **name** pointing  
-    **sup2** root node of the pointing  
-    **sup3** levels to display (relative to sup2)  
-    **sup4** comma separated list of levels to disable (relative to sup2)
+**name** pointing  
+**sup2** root node of the pointing  
+**sup3** levels to display (relative to sup2)  
+**sup4** comma separated list of levels to disable (relative to sup2)
     
 
 * * *
@@ -247,7 +247,7 @@ Defines pointings to other nodes with legend. Works only in 'multi' mode.
 **sup4** comma separated list of levels to disable (relative to sup2)
 
     {foreach from=$pointing_legend item=pointing}
-        {link node=$pointing.node}">{$pointing.legend}{/link}
+        {link node=$pointing.node}{$pointing.legend}{/link}
     {/foreach}    
 
 * * *
@@ -256,8 +256,8 @@ Defines pointings to other nodes with legend. Works only in 'multi' mode.
 
 ## Xref
 
-    **name** xref  
-    **multi** have to be selected
+**name** xref  
+**multi** have to be selected
     
 
 * * *
@@ -266,9 +266,9 @@ Defines pointings to other nodes with legend. Works only in 'multi' mode.
 
 ## Xref Selection
 
-    **name** Xref Selection  
-    **multi** have to be selected  
-    **sup2** root node of the xref
+**name** Xref Selection  
+**multi** have to be selected  
+**sup2** root node of the xref
     
 
 * * *
@@ -281,13 +281,13 @@ Defines pointings to other nodes with legend. Works only in 'multi' mode.
 
 ### Archiving Date
 
-    **name** archiver_archive_date  
-    **sup1**  
+**name** archiver_archive_date  
+**sup1**  
     0: Leave archived nodes active  
     1: Deactivate archived nodes  
-    **sup3**  
+**sup3**  
     Nodename or Node-ID  
-    **sup4**  
+**sup4**  
     last: use last child as node  
     first: use first child as node
     
@@ -296,7 +296,7 @@ Defines pointings to other nodes with legend. Works only in 'multi' mode.
 
 ### Publishing Date
 
-    **name** archiver_publish_date
+**name** archiver_publish_date
     
 
 
