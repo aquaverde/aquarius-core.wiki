@@ -3,7 +3,7 @@ Welcome to the aquarius wiki!
 ***
 
 ### Documentation
-* **Requirements:** see doc/requirements.txt
+* **Requirements:** see [/doc/requirements.txt](https://github.com/aquaverde/aquarius-core/blob/master/doc/requirements.txt)
 * **Installation:** Have a look at the [blank aquarius](https://github.com/aquaverde/aquarius-blank#installation) template repository. Installing from scratch is not documented.
 * **Documentation:** see doc/aquadoc.txt
 
