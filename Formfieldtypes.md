@@ -241,10 +241,10 @@ Defines pointings to other nodes with legend. Works only in 'multi' mode.
 
 
 
-    _name_ pointing  
-    _sup2_ root node of the pointing  
-    _sup3_ levels to display (relative to sup2)  
-    _sup4_ comma separated list of levels to disable (relative to sup2)
+**name** pointing  
+**sup2** root node of the pointing  
+**sup3** levels to display (relative to sup2)  
+**sup4** comma separated list of levels to disable (relative to sup2)
     
 
 * * *
