@@ -204,6 +204,8 @@ Defines pointings to other nodes with legend. Works only in 'multi' mode.
 **sup3** levels to display (relative to sup2)  
 **sup4** comma separated list of levels to disable (relative to sup2)
 
+**Example**  
+
     {foreach from=$pointing_legend item=pointing}
         {link node=$pointing.node}{$pointing.legend}{/link}
     {/foreach}    
