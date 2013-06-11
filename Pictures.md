@@ -49,7 +49,7 @@ Using `resize`
 
 The option `inherit` causes the function to search the 'pictures' fields of the parents should the current content not have any. 
 
-    {dynamic}
+        {dynamic}
             {getfield field=pictures inherit=true pick=random var=background_picture}
             <img src="{$background_picture.file|escape}" alt="{$background_picture.legend|escape}" />
         {/dynamic}
@@ -63,7 +63,7 @@ This example assumes that the content form has a multi-file field called 'backgr
 
 
 
-    {getfield field=background_pictures shuffle=true var=background_pictures}                
+        {getfield field=background_pictures shuffle=true var=background_pictures}                
         <ul class="fadeBkg">
             {foreach from=$background_pictures item=background_picture}
                 <li><img src="{$background_picture.file}" alt="{$background_picture.legend|escape}" title="{$background_picture.legend|escape}" /></li>
