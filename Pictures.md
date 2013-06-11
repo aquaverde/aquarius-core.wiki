@@ -6,7 +6,7 @@
 
 ### Pictures Loop
 
-    <ul class="gallery">
+        <ul class="gallery">
             {foreach from=$pictures item=picture}
                 <li class="{cycle values=',,last'}>
                     <a href="{$picture.file}" rel="group1" title="{$picture.legend}">
