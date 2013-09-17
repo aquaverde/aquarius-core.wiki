@@ -87,7 +87,7 @@
 - with list  
 - check if subnodes exists 
 
-    <ul class="mainNav">
+        <ul class="mainNav">
             {list childrenof=root filter="has menu_position main"}
                 <li>{link node=$item.node class=",on"}{$title}{/link}
                     {if $item.active}
