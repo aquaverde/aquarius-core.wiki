@@ -11,7 +11,7 @@ Welcome to the aquarius wiki!
 
 
 ### Websites Developement
-* **[Templating](/aquarius-core/wiki/aquarius-Templating)**
+* **[Templating](aquaverde/aquarius-core/wiki/aquarius-Templating)**
   * [Code snippets](/aquaverde/aquarius-core/wiki/aquarius-Templating)  
   * [Navigation](/aquaverde/aquarius-core/wiki/Navigation)   
   * [Pictures](/aquaverde/aquarius-core/wiki/Pictures)  
