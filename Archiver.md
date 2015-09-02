@@ -16,3 +16,6 @@ Form arguments for archiver:
 *   sup1: 1 -> deactivate node when archiving 
 *   sup3: target node (name or id) 
 *   sup4: "first" -> archive to the 1st subnode 
+
+## config
+$config['archiver']['archiving_delay'] = '+1 day';
